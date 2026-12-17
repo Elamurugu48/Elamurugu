@@ -2,7 +2,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Embedded+Systems+Engineering+Student+%F0%9F%94%A7;Arduino+%7C+RTL+%7C+FPGA+Developer+%F0%9F%9A%80;Edge+AI+%7C+TinyML+%7C+IoT+Builder+%F0%9F%A4%96;Aspiring+VLSI+%2B+Design Verification+%F0%9F%92%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Embedded+Systems+Engineering+Student+%F0%9F%94%A7;Arduino+%7C+RTL+%7C+FPGA+Developer+%F0%9F%9A%80;Edge+AI+%7C+TinyML+%7C+IoT+Builder+%F0%9F%A4%96;Aspiring+VLSI+%2B+Design+Verification+%F0%9F%92%A1" alt="Typing SVG" />
   </a>
 </div>
 
@@ -116,7 +116,7 @@ int main() {
 ## 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/elamurugu-s">
+  <a href="https://github.com/Elamurugu48/Elamurugu">
     <img height="170" src="https://github-readme-stats.vercel.app/api?username=elamurugu-s&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" alt="GitHub Stats"/>
   </a>
   <a href="https://github.com/elamurugu-s">
@@ -161,6 +161,7 @@ int main() {
 - 🤝 Demonstrated strong skills in **technology development, collaboration, and creative thinking**
 - 🛠️ Contributed to building **innovative solutions** in a highly competitive environment
 - 🚀 Gained industry exposure in **embedded systems and software innovation**
+- 🚀 Gained industry exposure in **Bharat Heavy Electricals Limited** as a Intern
 
 </details>
 
