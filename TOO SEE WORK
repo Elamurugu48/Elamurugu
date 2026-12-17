@@ -1,0 +1,32 @@
+# SDN-Based Intelligent Dynamic Spectrum Allocation
+for Cognitive IoT Networks Using Deep Reinforcement Learning
+
+A Deep Reinforcement Learning model that dynamically allocates wireless 
+spectrum in Cognitive IoT networks using a Software-Defined Networking (SDN) approach.
+
+## 🔗 Project Link
+
+### 👉 [**CLICK HERE TO OPEN THE PROJECT IN GOOGLE COLAB**]
+( https://colab.research.google.com/drive/1h0pjXNC45a832911bB_QqGcnCqzdlTt3?usp=sharing)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
+( https://colab.research.google.com/drive/1h0pjXNC45a832911bB_QqGcnCqzdlTt3?usp=sharing)
+
+## 🛠 Tools Used
+
+- Python
+- Google Colab
+- TensorFlow / PyTorch (DRL model)
+- ADD ANY OTHER LIBRARIES YOU USED (NumPy, Matplotlib, etc.)
+
+## 📌 About
+
+The number of IoT devices is growing fast, and the wireless spectrum they share is limited. 
+Fixed spectrum allocation wastes channels and causes interference. 
+This project uses Deep Reinforcement Learning (DRL) so that an agent learns to assign spectrum to IoT devices based on current network conditions. 
+The SDN concept provides a central controller that has a global view of the network and applies the allocation decisions.
+
+## 🎯 Objective
+
+To improve spectrum utilization and reduce interference in 
+Cognitive IoT networks by learning an allocation policy instead of using fixed rules.
