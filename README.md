@@ -230,7 +230,7 @@ int main() {
 
 | Degree | Institution | Year | Score |
 |:-------|:------------|:----:|:-----:|
-| 🎓 B.E. Electronics & Communication Engineering | Dhanalakshmi Srinivasan Engineering College, Perambalur | 2023 – 2027 | CGPA: 8.15/10 |
+| 🎓 B.E. Electronics & Communication Engineering | Dhanalakshmi Srinivasan Engineering College, Perambalur | 2023 – 2027 | CGPA: 8.32/10 |
 | 📚 HSC – State Board of Tamil Nadu | Zamindar Higher Secondary School | 2022 – 2023 | 64.5% |
 
 </div>
